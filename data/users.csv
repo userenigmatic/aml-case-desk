@@ -1,0 +1,6 @@
+user_id,name,role,active
+u1,Alice Analyst,Analyst,1
+u2,Bob Analyst,Analyst,1
+u3,Cara QA,QA,1
+u4,Dan QA,QA,1
+u5,Eve Manager,Manager,1

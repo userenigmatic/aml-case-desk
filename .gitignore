@@ -1,0 +1,31 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+.venv*/
+env/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# os
+.DS_Store
+Thumbs.db
+
+# env/config
+.env
+*.log
+
+# data exports generated locally
+*_audit.csv
+case_*_sar.md
+
+# node (if you experiment)
+node_modules/
+
+# vscode / ide
+.vscode/
+.idea/
