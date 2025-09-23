@@ -1,9 +1,6 @@
-# AML Case Desk — Mini Case-Management App (SQL Server + Streamlit)
+# AML Case Desk: Mini Case-Management App - SQL Server & Streamlit - 
 
 A compact, realistic AML case desk to demonstrate queues, case actions, QA sampling, audit exports, and SAR summaries. Built for interview-readiness and quick demos.
-
-## Why this exists
-Hiring managers want to see you understand *operations*, not just modelling: queues, workflows, evidence trails, QA, and exports. This repo gives them something they actually want to click.
 
 ## Features
 - Triage view with filters (owner, risk, search, include closed)
