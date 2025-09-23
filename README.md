@@ -12,7 +12,7 @@ A compact, realistic AML case desk to demonstrate queues, case actions, QA sampl
 
 ---
 
-## Architecture (high level)
+## Architecture 
 
 Streamlit UI (triage | case | qa | exports)
 ↕ pyodbc
@@ -27,7 +27,7 @@ Filesystem (audit.csv, case_*.md)
 
 ---
 
-## Data Model (SQL Server)
+## Data Model -SQL Server-
 
 - `users(user_id PK, name, role CHECK IN ('Analyst','QA','Manager'), active BIT)`
 - `cases(case_id PK, ..., status CHECK IN ('New','In Review','Closed'), owner FK→users, disposition CHECK IN ('','No SAR','SAR','Escalate'), qa_* fields)`
@@ -36,7 +36,7 @@ Filesystem (audit.csv, case_*.md)
 
 ---
 
-## Quickstart (5 minutes)
+## Quickstart 
 
 ### 0) Prerequisites
 - Python 3.11+
@@ -55,7 +55,7 @@ GO
 -- if you don't have it handy, import the CSVs with the SSMS Import Wizard and fix types,
 -- or create the tables and use BULK INSERT (recommended).
 
-2) Seed data (CSV → SQL Server)
+2) Seed data -CSV -- SQL Server-
 
 Use SSMS Import Wizard or BULK INSERT (recommended to keep schema constraints):
 
